@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Task Execute"
+  short_description: "Execute Task Cards in the resolved project repository"
+  default_prompt: "Resolve the current project context from environment variables, skills/project-task-context.json, and the current Git remote. Then fetch the specified Notion Task Card from the resolved Task Board, confirm the task belongs in the resolved repository, review feasibility and questions, execute only when clear, then ask whether to run notion-task-report."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Task Workflow"
+  short_description: "Orchestrate project Notion task workflows"
+  default_prompt: "Use $notion-task-work-flow to register, execute, and report this project task."

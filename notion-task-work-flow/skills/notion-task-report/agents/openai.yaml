@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Task Report"
+  short_description: "Report task outcomes and submit accepted work to the resolved GitHub repository"
+  default_prompt: "Resolve the current project context from environment variables, skills/project-task-context.json, and the current Git remote. Then document the actual task outcome in the resolved Notion Task Board, create an Execution Report, update result fields, and sync the local Task Number Registry status without using Notion AI-only query tools. When the user explicitly says human review passed and asks to submit to GitHub, inspect Git state, verify the current remote matches the resolved GitHub target, commit only task-related changes, push the current branch, then update Notion with the Git evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Task Register"
+  short_description: "Register project tasks in the resolved Notion Task Board"
+  default_prompt: "Resolve the current project context from environment variables, skills/project-task-context.json, and the current Git remote. Then clarify the requirement, confirm it belongs to the resolved project domain, generate the next Task Number from the local registry, create or revise its Notion Task Card in the resolved Task Board, and record the human approval status."
